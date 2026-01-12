@@ -1,0 +1,142 @@
+header {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 25px;
+}
+h1 {
+        display: none ;
+}
+* {
+	padding: 0px;
+	margin: 0px;
+	font-family: "Plus Jakarta Sans";
+}
+
+nav {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-evenly;
+	align-items: center;
+        gap: 75px;
+}
+.study {
+        background-color: #F4CB5F;
+}
+main {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	align-items: center;
+	gap: 25px;
+        width: 100%;
+}
+.left {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	border: solid black 2px;
+	border-radius: 12px;
+}
+select {
+	border: none;
+}
+.flash {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.zone {
+	display: flex;
+	flex-direction: center;
+	border: solid black 1px;
+	border-radius: 999px;
+	padding: 5px 12px;
+	align-items: center;
+	justify-content: center;
+	width: fit-content;
+}
+.input {
+	display: flex;
+	flex-direction: row;
+	justify-content: start;
+}
+.top {
+	display: flex;
+	flex-direction: column;
+	padding: 15px;
+	border-bottom: solid black 2px;
+	gap: 10px;
+}
+
+.mid {  display: flex;
+        flex-direction: column;
+	padding: 15px;
+        gap: 25px;
+}
+
+.Answer {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	border: solid 2px black;
+	padding: 110px 20px;
+	gap: 30px;
+	background-color: #fd8ae5;
+	border-radius: 25px;
+	position: relative;
+	min-height: 15vh;
+}
+.devl {
+        background-color: white;
+}
+.butt {
+	border: none;
+	background-color: transparent;
+	font-weight: 500;
+	font-size: 20px;
+}
+.progressBar {
+	display: flex;
+	gap: 10px;
+}
+.progress {
+	border: solid black 1px;
+	width: 110px;
+	border-radius: 9999px;
+	background-color: white;
+}
+
+.grayStars {
+	position: absolute;
+	top: 120px;
+	left: 306px;
+}
+
+.yellowStars {
+	position: absolute;
+	top: 381px;
+	left: 36px;
+}
+.ikt-reset {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+}
+.ikt {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background-color: ;
+	width: 93%;
+}
+
+.reset {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background-color: #F4CB5F;
+	width: 93%;
+}
